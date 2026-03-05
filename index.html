@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Mahasiswa API</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h2>Data Mahasiswa</h2>
+            <p>Sistem Informasi Akademik</p>
+        </header>
+
+        <section class="form-section">
+            <form id="mhsForm">
+                <input type="hidden" id="mhsId">
+                <input type="text" id="npm" placeholder="NPM" required>
+                <input type="text" id="nama" placeholder="Nama Lengkap" required>
+                <input type="text" id="jurusan" placeholder="Jurusan" required>
+                <button type="submit" id="btnSubmit" class="btn btn-add">Tambah Data</button>
+            </form>
+        </section>
+
+        <section class="table-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th>NPM</th>
+                        <th>Nama</th>
+                        <th>Jurusan</th>
+                        <th>Aksi</th>
+                    </tr>
+                    <input type="hidden" id="mhsId">
+                </thead>
+                <tbody id="tabelBody">
+                    </tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
